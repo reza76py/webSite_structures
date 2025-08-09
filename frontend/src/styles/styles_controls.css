@@ -1,0 +1,26 @@
+@layer components {
+  .form-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-4;
+  }
+  .field-label {
+    @apply text-sm;
+  }
+  .input {
+    @apply bg-slate-900 border border-slate-700 rounded px-3 py-2;
+  }
+  .select {
+    @apply bg-slate-900 border border-slate-700 rounded px-3 py-2;
+  }
+  .btn {
+    @apply px-4 py-2 rounded-xl disabled:opacity-50 transition;
+  }
+  .btn-primary {
+    @apply btn bg-indigo-600 hover:bg-indigo-500;
+  }
+  .btn-success {
+    @apply btn bg-emerald-600 hover:bg-emerald-500;
+  }
+  .btn-warning {
+    @apply btn bg-amber-600 hover:bg-amber-500;
+  }
+}

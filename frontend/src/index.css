@@ -1,0 +1,9 @@
+/* put imports first */
+@import "./styles/styles_panel.css";
+@import "./styles/styles_results.css";
+@import "./styles/styles_controls.css";
+
+/* then Tailwind layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

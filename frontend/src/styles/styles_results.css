@@ -1,0 +1,14 @@
+@layer components {
+  .results {
+    @apply card-dark;
+  }
+  .results-title {
+    @apply font-semibold mb-2;
+  }
+  .results-list {
+    @apply text-sm space-y-1;
+  }
+  .error {
+    @apply text-red-300 text-sm;
+  }
+}
